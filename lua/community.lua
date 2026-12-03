@@ -12,4 +12,5 @@ return {
   { import = "astrocommunity.pack.rust" },
   { import = "astrocommunity.git.neogit" },
   { import = "astrocommunity.git.diffview-plus-nvim" },
+  { import = "astrocommunity.git.git-blame-nvim" },
 }
